@@ -1,2 +1,9 @@
+
 Django==6.0.2
 django-ckeditor==6.7.3
+razorpay
+Pillow
+gunicorn
+whitenoise
+dj-database-url
+psycopg[binary]
